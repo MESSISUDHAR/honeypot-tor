@@ -1,0 +1,40 @@
+[
+  {
+    "fingerprint": "A1B2C3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0",
+    "nickname": "DemoEntry",
+    "ip": "185.220.100.240",
+    "or_port": 443,
+    "dir_port": 80,
+    "flags": ["Fast", "Stable", "Valid"],
+    "country": "DE",
+    "bandwidth": 1000000,
+    "uptime": 86400,
+    "last_seen": "2024-01-15T10:00:00"
+  },
+  {
+    "fingerprint": "B2C3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1",
+    "nickname": "DemoMiddle",
+    "ip": "185.220.101.1",
+    "or_port": 443,
+    "dir_port": 80,
+    "flags": ["Fast", "Stable"],
+    "country": "US",
+    "bandwidth": 2000000,
+    "uptime": 172800,
+    "last_seen": "2024-01-15T10:00:00"
+  },
+  {
+    "fingerprint": "C3D4E5F6G7H8I9J0K1L2M3N4O5P6Q7R8S9T0U1V2",
+    "nickname": "DemoExit",
+    "ip": "45.33.2.1",
+    "or_port": 443,
+    "dir_port": 80,
+    "flags": ["Fast", "Stable", "Exit"],
+    "country": "NL",
+    "bandwidth": 1500000,
+    "uptime": 259200,
+    "last_seen": "2024-01-15T10:00:00"
+  }
+]
+
+

@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Data (keep structure, ignore large files)
+data/*.pcap
+data/temp_*
+models/*.pkl
+!models/.gitkeep
+data/reports/*.pdf
+
+# Environment
+.env
+.env.local
+
+# Frontend build
+frontend/dist/
+frontend/build/
+
+# Honeypot logs (keep sample, ignore runtime)
+honeypot/logs.csv
+!honeypot/logs.csv.sample
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+

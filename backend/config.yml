@@ -1,0 +1,43 @@
+# TOR-TRACE Configuration File
+# BEGINNER NOTE: This file contains settings that control how the correlation engine works.
+# You can modify these values to adjust the behavior of the system.
+
+# Time window for correlation (in seconds)
+# This is the maximum time difference we allow between entry and exit node timestamps
+time_window_seconds: 5
+
+# Estimated Tor latency (in seconds)
+# Typical Tor circuits have latency between 3-7 seconds
+estimated_tor_latency_min: 3
+estimated_tor_latency_max: 7
+
+# Feature weights for confidence scoring
+# These weights control how much each factor contributes to the final confidence score
+weights:
+  timing: 0.4      # Weight for timing correlation score
+  volume: 0.3      # Weight for volume similarity score
+  ml_anomaly: 0.3  # Weight for ML anomaly detection (higher = more suspicious)
+
+# PCAP file paths
+pcap_path: "demo/sample.pcap"
+demo_pcap_path: "demo/sample.pcap"
+
+# Onionoo API URL for fetching Tor node data
+onionoo_url: "https://onionoo.torproject.org/details"
+
+# ML model settings
+ml_model_path: "models/model.pkl"
+ml_threshold: 0.5  # Anomaly threshold (0-1, higher = more strict)
+
+# Honeypot settings
+honeypot_url: "http://localhost:5000"
+honeypot_logs_path: "honeypot/logs.csv"
+
+# Data paths
+tor_nodes_path: "data/tor_nodes.json"
+results_path: "data/results"
+
+# Report settings
+report_output_path: "data/reports"
+
+

@@ -1,0 +1,35 @@
+# Sample PCAP File Information
+
+This is a placeholder file. In a real deployment, this would be a binary PCAP file containing network packet captures.
+
+## Using Real PCAP Files
+
+1. Obtain a PCAP file from network monitoring or capture tools
+2. Place it in the `demo/` directory as `sample.pcap`
+3. The system will parse it using Scapy
+
+## Demo Mode
+
+The system includes demo flow data that is generated programmatically when no PCAP file is available. This allows the system to work without requiring actual network captures.
+
+## PCAP File Format
+
+PCAP files should contain:
+- Network packets captured from entry/exit nodes
+- TCP/UDP traffic flows
+- Timestamp information
+- Packet size and payload data
+
+## Tools for Creating PCAP Files
+
+- Wireshark: Capture and save network traffic
+- tcpdump: Command-line packet capture
+- Scapy: Python library for packet manipulation
+
+## Notes
+
+- PCAP files can be large - consider using sample captures for testing
+- Ensure PCAP files are from authorized network monitoring
+- Respect privacy and legal requirements when capturing network traffic
+
+
